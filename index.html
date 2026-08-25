@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Happy Birthday 💗</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- LOADING SCREEN -->
+    <div id="loadingScreen">
+        <div class="loader-heart">♡</div>
+        <h1>It's Her Birthday...</h1>
+        <p>Something special is waiting for you 💗</p>
+    </div>
+
+    <!-- LOCK SCREEN -->
+    <div id="lockScreen" class="hidden">
+
+        <div class="lock-card">
+
+            <div class="lock-icon">🔒</div>
+
+            <h1>Private Birthday</h1>
+
+            <p>Enter the special date to unlock 💕</p>
+
+            <div class="pin-display" id="pinDisplay">
+                • • • •
+            </div>
+
+            <div class="keypad">
+
+                <button onclick="pressKey('1')">1</button>
+                <button onclick="pressKey('2')">2</button>
+                <button onclick="pressKey('3')">3</button>
+
+                <button onclick="pressKey('4')">4</button>
+                <button onclick="pressKey('5')">5</button>
+                <button onclick="pressKey('6')">6</button>
+
+                <button onclick="pressKey('7')">7</button>
+                <button onclick="pressKey('8')">8</button>
+                <button onclick="pressKey('9')">9</button>
+
+                <button onclick="clearPin()">⌫</button>
+                <button onclick="pressKey('0')">0</button>
+                <button onclick="checkPin()">✓</button>
+
+            </div>
+
+            <p id="wrongPin"></p>
+
+        </div>
+
+    </div>
+
+
+    <!-- BIRTHDAY WEBSITE -->
+    <div id="birthdayPage" class="hidden">
+
+        <div class="butterflies">
+            🦋　　🦋　　　🦋
+        </div>
+
+        <section class="hero">
+
+            <div class="flowers left">🌸🌷🌹</div>
+
+            <div class="hero-content">
+
+                <p class="small-title">
+                    A VERY SPECIAL DAY
+                </p>
+
+                <h1>
+                    Happy Birthday
+                </h1>
+
+                <h2>
+                    My Girl 💗
+                </h2>
+
+                <p class="hero-message">
+                    Today is not just another day...
+                    today is the day someone truly special
+                    came into this world. ✨
+                </p>
+
+                <button class="start-button" onclick="openBook()">
+                    Open Your Surprise 💌
+                </button>
+
+            </div>
+
+            <div class="flowers right">🌹🌷🌸</div>
+
+        </section>
+
+
+        <!-- BIRTHDAY BOOK -->
+
+        <section id="bookSection" class="book-section hidden">
+
+            <div class="book">
+
+                <div class="book-decoration">
+                    🧸　🦋　🌸
+                </div>
+
+                <div class="page">
+
+                    <div class="page-number" id="pageNumber">
+                        1 / 5
+                    </div>
+
+                    <h2 id="noteTitle">
+                        A Little Note For You 💗
+                    </h2>
+
+                    <p id="noteText">
+                        Happy Birthday to one of the most beautiful
+                        souls I've ever known.
+                        <br><br>
+                        You deserve all the happiness,
+                        smiles and beautiful moments in the world.
+                    </p>
+
+                    <div class="page-decoration">
+                        🌷　🦋　🌷
+                    </div>
+
+                    <div class="book-buttons">
+
+                        <button onclick="previousPage()" id="prevBtn">
+                            ← Previous
+                        </button>
+
+                        <button onclick="nextPage()" id="nextBtn">
+                            Next →
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- FINAL MESSAGE -->
+
+        <section id="finalSection" class="final-section hidden">
+
+            <div class="final-card">
+
+                <div class="teddy">
+                    🧸
+                </div>
+
+                <h1>
+                    Happy Birthday 💗
+                </h1>
+
+                <h2>
+                    My Girl
+                </h2>
+
+                <p>
+                    May your life always be filled with
+                    happiness, love, beautiful memories
+                    and countless reasons to smile.
+                </p>
+
+                <div class="final-flowers">
+                    🌸 🌷 🌹 🌷 🌸
+                </div>
+
+                <p class="signature">
+                    With lots of love & good wishes 💕
+                </p>
+
+            </div>
+
+        </section>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
